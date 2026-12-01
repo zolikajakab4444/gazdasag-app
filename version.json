@@ -1,5 +1,5 @@
 {
-  "version": "1.9",
-  "changelog": ["GitHub-os automatikus frissítés-ellenőrzés", "Frissítés keresése gomb a menüben", "Oldalsó menü, Naptár, Takarmány érték"],
-  "apkUrl": "https://github.com/zolikajakab4444/gazdasag-app/releases/download/v1.9/Gazdasag.apk"
+  "version": "1.10",
+  "changelog": ["Borjúk listája fülszámmal", "Nyomtatható borjú lista", "Borjúk darabszáma automatikus"],
+  "apkUrl": "https://github.com/zolikajakab4444/gazdasag-app/releases/download/v1.10/Gazdasag.apk"
 }
