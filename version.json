@@ -1,5 +1,5 @@
 {
-  "version": "1.10",
-  "changelog": ["Borjúk listája fülszámmal", "Nyomtatható borjú lista", "Borjúk darabszáma automatikus"],
-  "apkUrl": "https://github.com/zolikajakab4444/gazdasag-app/releases/download/v1.10/Gazdasag.apk"
+  "version": "1.11",
+  "changelog": ["Frissítés után magától megnyílik a telepítő", "Borjúk listája fülszámmal", "Nyomtatható borjú lista"],
+  "apkUrl": "https://github.com/zolikajakab4444/gazdasag-app/releases/download/v1.11/Gazdasag.apk"
 }
