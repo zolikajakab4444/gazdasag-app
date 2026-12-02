@@ -1,5 +1,5 @@
 {
-  "version": "1.11",
-  "changelog": ["Frissítés után magától megnyílik a telepítő", "Borjúk listája fülszámmal", "Nyomtatható borjú lista"],
-  "apkUrl": "https://github.com/zolikajakab4444/gazdasag-app/releases/download/v1.11/Gazdasag.apk"
+  "version": "1.39",
+  "changelog": ["Gépek menü - Traktorok és Gépek", "Alkatrészek traktorokhoz és gépekhez + automatikus kiadás", "Gépek almenü a menüben - Traktorok, Gépek külön oldal", "Külön adatlap minden traktornak / gépnek az Alkatrészekhez"],
+  "apkUrl": "https://github.com/zolikajakab4444/gazdasag-app/releases/download/v1.39/Gazdasag.apk"
 }
