@@ -1,5 +1,7 @@
 {
-  "version": "1.39",
-  "changelog": ["Gépek menü - Traktorok és Gépek", "Alkatrészek traktorokhoz és gépekhez + automatikus kiadás", "Gépek almenü a menüben - Traktorok, Gépek külön oldal", "Külön adatlap minden traktornak / gépnek az Alkatrészekhez"],
-  "apkUrl": "https://github.com/zolikajakab4444/gazdasag-app/releases/download/v1.39/Gazdasag.apk"
+  "version": "1.48",
+  "apkUrl": "https://github.com/zolikajakab4444/gazdasag-app/releases/download/v1.48/IDE-AZ-APK-FÁJLNEVE.apk",
+  "changelog": [
+    "🔍 A földnevek csak közelről (nagyítás 15-től) látszanak, távolabbról nem zsúfolják a térképet. 📍 A „Hol vagyok” most 10 másodpercig vár, megmondja a valódi okot, és zöld jelölőt tesz a helyedre."
+  ]
 }
